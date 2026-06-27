@@ -1,0 +1,21 @@
+# ROS2 build folders
+build/
+install/
+log/
+
+# Accidentally created folders inside src
+src/build/
+src/install/
+src/log/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Linux
+*.swp
+*~
+.DS_Store
